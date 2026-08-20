@@ -1,0 +1,6 @@
+{
+  "name": "Niharika Earning",
+  "description": "A Legitimate Rewards Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
